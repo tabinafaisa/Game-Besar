@@ -1361,6 +1361,14 @@
         "name": "Glossy Coba Lagi Retry Button.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "Neon Mystery Component Selection Panel.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Neon Mystery Component Selection Panel.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -1394,7 +1402,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 4.030080642466891,
+        "zoomFactor": 0.4225769660042309,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
@@ -6613,6 +6621,40 @@
           "x": 643,
           "y": 402,
           "zOrder": 151,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 23,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "Textskip",
+          "persistentUuid": "aab5b8f6-d917-41a4-a0d2-66bd8c4505b8",
+          "width": 463,
+          "x": 514,
+          "y": 639,
+          "zOrder": 152,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 360,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "petunjukpilihkomponen",
+          "persistentUuid": "87af4063-2f7a-45e2-8a09-17015402d063",
+          "width": 329,
+          "x": 10,
+          "y": 149,
+          "zOrder": 153,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -12577,6 +12619,111 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": true,
+          "italic": false,
+          "name": "Textskip",
+          "persistentUuid": "2924f174-2a37-428d-b740-ad1625bcff86",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Tekan SPACE untuk melewati dialog                         Tekan ENTER untuk melanjutkan",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 10,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Tekan SPACE untuk melewati dialog                         Tekan ENTER untuk melanjutkan",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 10,
+            "lineHeight": 0,
+            "color": "0;0;0"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "petunjukpilihkomponen",
+          "persistentUuid": "d3b35755-c304-4793-83ce-55a8f58c1d73",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Neon Mystery Component Selection Panel.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 162,
+                            "y": 12
+                          },
+                          {
+                            "x": 1034,
+                            "y": 12
+                          },
+                          {
+                            "x": 1034,
+                            "y": 1281
+                          },
+                          {
+                            "x": 162,
+                            "y": 1281
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -12845,6 +12992,12 @@
           },
           {
             "objectName": "berhasil"
+          },
+          {
+            "objectName": "Textskip"
+          },
+          {
+            "objectName": "petunjukpilihkomponen"
           }
         ]
       },
@@ -13042,6 +13195,15 @@
                     "NewSprite",
                     "TopDownMovement",
                     "no"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "Textskip",
+                    ""
                   ]
                 }
               ]
@@ -13422,6 +13584,14 @@
                     "NewSprite",
                     "TopDownMovement",
                     "yes"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Textskip"
                   ]
                 }
               ]
@@ -14215,6 +14385,14 @@
               "parameters": [
                 "p_koneksi"
               ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "petunjukpilihkomponen"
+              ]
             }
           ]
         },
@@ -14728,6 +14906,15 @@
               },
               "parameters": [
                 "checkcircuit",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "petunjukpilihkomponen",
                 ""
               ]
             },
@@ -16147,6 +16334,14 @@
             },
             {
               "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "petunjukpilihkomponen"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetNumberVariable"
               },
               "parameters": [
@@ -16368,6 +16563,14 @@
             },
             {
               "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "petunjukpilihkomponen"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetNumberVariable"
               },
               "parameters": [
@@ -16522,6 +16725,15 @@
               },
               "parameters": [
                 "checkcircuit",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Show"
+              },
+              "parameters": [
+                "petunjukpilihkomponen",
                 ""
               ]
             },
@@ -16843,6 +17055,14 @@
               },
               "parameters": [
                 "pico"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "petunjukpilihkomponen"
               ]
             },
             {
@@ -18912,6 +19132,14 @@
               "parameters": [
                 "p_koneksi"
               ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "petunjukpilihkomponen"
+              ]
             }
           ]
         },
@@ -20638,6 +20866,14 @@
             },
             {
               "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Scenelv2"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetNumberVariable"
               },
               "parameters": [
@@ -20880,6 +21116,14 @@
               },
               "parameters": [
                 "komponensalah"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Scenelv2"
               ]
             },
             {
@@ -21323,6 +21567,14 @@
               },
               "parameters": [
                 "buttonconnect"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "Scenelv2"
               ]
             }
           ]
@@ -22113,12 +22365,36 @@
             },
             {
               "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "panelinventory"
+              ]
+            },
+            {
+              "type": {
                 "value": "SetNumberVariable"
               },
               "parameters": [
                 "Level3DialogOpen",
                 "=",
                 "4"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "checkcircuit"
+              ]
+            },
+            {
+              "type": {
+                "value": "Hide"
+              },
+              "parameters": [
+                "petunjukpilihkomponen"
               ]
             }
           ]
@@ -22299,6 +22575,219 @@
               },
               "parameters": [
                 "buttonulangi"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Space\""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "DialogueStage",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TypeProgress",
+                    "=",
+                    "StrLength(Full1)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TeksPertama",
+                    "Text",
+                    "=",
+                    "Full1"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "DialogueStage",
+                    "=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "TypeProgress",
+                    "=",
+                    "StrLength(Full2)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TeksPertama",
+                    "Text",
+                    "=",
+                    "Full2"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "L1DialogueStage",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "L1TypeProgress",
+                    "=",
+                    "StrLength(VariableString(L1FullText1))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Teks1Level1",
+                    "Text",
+                    "=",
+                    "VariableString(L1FullText)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Level2DialogOpen",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "L2TypeProgress",
+                    "=",
+                    "StrLength(VariableString(L2FullText))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TeksAwalLevel2",
+                    "Text",
+                    "=",
+                    "VariableString(L2FullText)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "Level3DialogOpen",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "L3TypeProgress",
+                    "=",
+                    "StrLength(VariableString(L3FullText))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "TeksLevel3",
+                    "Text",
+                    "=",
+                    "VariableString(L3FullText)"
+                  ]
+                }
               ]
             }
           ]
