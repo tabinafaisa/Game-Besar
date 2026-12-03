@@ -13639,16 +13639,6 @@
                 "NewSprite",
                 "TopDownMovement"
               ]
-            },
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlipX"
-              },
-              "parameters": [
-                "NewSprite",
-                "Flippable",
-                "yes"
-              ]
             }
           ]
         },
